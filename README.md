@@ -15,11 +15,14 @@ It is the big sister of [PCEHeroTN-Beta](https://github.com/terracide303/PCEHero
 This is version 1.0, the first release. It works on my board; I would like to know how it does on yours.
 **The source code of the FPGA core will be released this month.** It needs some cleaning and a few fixes first. The source of the RP2350 firmware is already here, in the zip. What changed: [CHANGES.md](CHANGES.md).
 
+**Everything is already compiled and ready to use.** You only need two files from this page, the core and the firmware, and you do not have to build anything. Follow *Install* below.
+
 ## What you need
 
 - An Icepi Zero 45F on the MiSTle carrier board, with an RP2350 (Pico 2)
 - A micro SD card (FAT32)
 - A USB gamepad, or two
+- A computer to put the two files on the board, with the free tool [openFPGALoader](https://github.com/trabucayre/openFPGALoader) (Windows, Mac or Linux)
 - An HDMI screen
 - For CD games: **your own System Card file** (see below, I can't give you one)
 
@@ -27,8 +30,8 @@ This is version 1.0, the first release. It works on my board; I would like to kn
 
 | File | What it is |
 |---|---|
-| `PCEHero_V1.0.bit` | The core, for the Icepi Zero 45F |
-| `fpga_companion_pcehero_rp2350.uf2` | Firmware for the RP2350. **Use this one, not the standard FPGA-Companion** (see below) |
+| `PCEHero_V1.0.bit` | The core, for the Icepi Zero 45F. **Compiled, ready to use** |
+| `fpga_companion_pcehero_rp2350.uf2` | Firmware for the RP2350. **Compiled, ready to use. Use this one, not the standard FPGA-Companion** (see below) |
 | `PCEHero_RP2350_firmware_source.zip` | The source code of that firmware, with how it is built |
 
 ## About the RP2350 firmware
@@ -36,6 +39,8 @@ This is version 1.0, the first release. It works on my board; I would like to kn
 The RP2350 runs [FPGA-Companion](https://github.com/MiSTle-Dev/FPGA-Companion): it reads the SD card and the USB gamepads and shows the menu. The standard FPGA-Companion has no CD-ROM support, so we had to change it: the RP2350 now plays the part of the CD drive and **streams the disc from the SD card to the core**, and it also keeps your saves. Because of that, **this firmware is made for PCEHero only**. If you flash the standard FPGA-Companion, CD games will not work. The source of our firmware is in the zip next to it.
 
 ## Install
+
+**0. Download the two files.** Click `PCEHero_V1.0.bit` in the list above and press the download button, then do the same for `fpga_companion_pcehero_rp2350.uf2`. (Or press the green *Code* button → *Download ZIP* to get everything at once.)
 
 **1. The RP2350 firmware (once).**
 Unplug the carrier. Hold **SW1** and plug it in at **J2**. A drive called `RP2350` appears.
