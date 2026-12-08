@@ -24,4 +24,4 @@ The first release of PCEHero, the Icepi Zero 45F version.
 - SuperGrafx (needs a bigger FPGA)
 - The "original" MiSTer colours
 - More than two players, mouse
-- The source code (not out yet)
+- The FPGA source code: it will be released this month, after some cleaning and fixes (the RP2350 firmware source is in the zip)

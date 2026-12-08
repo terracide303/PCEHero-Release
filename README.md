@@ -13,7 +13,7 @@ PC Engine / TurboGrafx-16 for the **Icepi Zero 45F**. It plays HuCard games, **C
 It is the big sister of [PCEHeroTN-Beta](https://github.com/terracide303/PCEHeroTN-Beta) (the Tang Nano 20K version).
 
 This is version 1.0, the first release. It works on my board; I would like to know how it does on yours.
-The source code is not out yet. What changed: [CHANGES.md](CHANGES.md).
+**The source code of the FPGA core will be released this month.** It needs some cleaning and a few fixes first. The source of the RP2350 firmware is already here, in the zip. What changed: [CHANGES.md](CHANGES.md).
 
 ## What you need
 
