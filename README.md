@@ -29,10 +29,11 @@ The source code is not out yet. What changed: [CHANGES.md](CHANGES.md).
 |---|---|
 | `PCEHero_V1.0.bit` | The core, for the Icepi Zero 45F |
 | `fpga_companion_pcehero_rp2350.uf2` | Firmware for the RP2350. **Use this one, not the standard FPGA-Companion** (see below) |
+| `PCEHero_RP2350_firmware_source.zip` | The source code of that firmware, with how it is built |
 
 ## About the RP2350 firmware
 
-The RP2350 runs [FPGA-Companion](https://github.com/MiSTle-Dev/FPGA-Companion): it reads the SD card and the USB gamepads and shows the menu. The standard FPGA-Companion has no CD-ROM support, so we had to change it: the RP2350 now plays the part of the CD drive and **streams the disc from the SD card to the core**, and it also keeps your saves. Because of that, **this firmware is made for PCEHero only**. If you flash the standard FPGA-Companion, CD games will not work.
+The RP2350 runs [FPGA-Companion](https://github.com/MiSTle-Dev/FPGA-Companion): it reads the SD card and the USB gamepads and shows the menu. The standard FPGA-Companion has no CD-ROM support, so we had to change it: the RP2350 now plays the part of the CD drive and **streams the disc from the SD card to the core**, and it also keeps your saves. Because of that, **this firmware is made for PCEHero only**. If you flash the standard FPGA-Companion, CD games will not work. The source of our firmware is in the zip next to it.
 
 ## Install
 
