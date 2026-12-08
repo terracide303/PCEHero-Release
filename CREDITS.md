@@ -26,7 +26,8 @@ The CRT-Lite scanline effect is our own (PCEHeroTN / CRTLiteTN), modelled on how
 
 ## Hardware
 
-- The **Icepi Zero** and the **MiSTle carrier** by MiSTle-Dev and the Icepi Zero community.
+- The **[Icepi Zero](https://github.com/cheyao/icepi-zero)** FPGA board (cheyao and the Icepi Zero community).
+- The **[MiSTle carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier)** board by [MiSTle-Dev](https://github.com/MiSTle-Dev).
 
 ## Licences
 

@@ -152,6 +152,16 @@ It works on both pads (the second one needs **Turbo Tap** switched on).
 
 Menu → **Controller** → **Pad: 6 Buttons** is for the games that use a six-button pad (the Street Fighter II kind): **X, Y, L and R** are then buttons III, IV, V and VI.
 
+## About MiSTle
+
+PCEHero is part of the **[MiSTle-Dev](https://github.com/MiSTle-Dev)** family, the *FPGA Retro Computing Framework* ([wiki](https://github.com/MiSTle-Dev/.github/wiki)). A MiSTle core is an FPGA core plus a small microcontroller that takes care of the SD card, the USB gamepads and the on-screen menu. The same firmware and the same carrier boards are used for many machines. Here are the main places:
+
+- **[MiSTle-Dev on GitHub](https://github.com/MiSTle-Dev)**: all the cores (Amiga, Atari ST, C64, SNES, ZX Spectrum and more)
+- **[FPGA-Companion](https://github.com/MiSTle-Dev/FPGA-Companion)**: the microcontroller firmware. Ours is a changed version of it, see above
+- **[Boards](https://github.com/MiSTle-Dev/Boards)**: the board designs, including the [Icepi Zero carrier](https://github.com/MiSTle-Dev/Boards/tree/main/icepi_carrier) this core runs on
+- **[snescore](https://github.com/MiSTle-Dev/snescore)** and **[MiniMig](https://github.com/MiSTle-Dev/MiniMig)**: the SNES and Amiga cores for the Icepi Zero, our examples for the board
+- The FPGA board itself is the **[Icepi Zero](https://github.com/cheyao/icepi-zero)**, an ECP5 board in the shape of a Pi Zero
+
 ## Thanks
 
 Lots of people made this possible: see [CREDITS.md](CREDITS.md). Licences are in the `licenses` folder.
